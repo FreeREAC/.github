@@ -41,13 +41,22 @@ public-domain corpus of address-sanitised capture fixtures).
 
 ## Install
 
-Fedora 44:
+Fedora 45 (x86_64, aarch64):
 
 ```
-sudo dnf config-manager addrepo --from-repofile=https://freereac.github.io/rpm/freereac.repo
-sudo rpm --import https://freereac.github.io/rpm/RPM-GPG-KEY-freereac
+sudo dnf install https://freereac.github.io/rpm/freereac-release.noarch.rpm
 sudo dnf install reac-pw
 ```
+
+Debian trixie and Raspberry Pi OS (amd64, arm64):
+
+```
+curl -fsSLO https://freereac.github.io/deb/freereac-release.deb && sudo apt install ./freereac-release.deb
+sudo apt update
+sudo apt install reac-pw
+```
+
+`reac-stageboxes` installs the same way and brings `reac-pw` with it.
 
 ## Licence
 
